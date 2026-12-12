@@ -108,3 +108,14 @@ uv run python main.py
 * **Classes e fonte de vídeo:** `CLASSES_DE_INTERESSE = [39, 41]` usa IDs do dataset COCO; adapte esses IDs ou treine um detector customizado para os SKUs reais do estabelecimento. `cv2.VideoCapture(0)` aponta para a câmera local padrão (pode ser substituído pelo índice de outra câmera ou URL RTSP).
 * **Desempenho em tempo real:** Chamar `model_tf.predict()` individualmente dentro do `for` de cada detecção pode gerar gargalo em CPUs ou quando há muitos objetos na tela. Em cenários de maior carga, considere agrupar os recortes em um único *batch* e aplicar *tracking* ou intervalo de frames.
 * **Persistência e integração:** Atualmente o alerta é exibido na tela (`ALERTA: Violado`); o ponto de integração com APIs, webhooks ou banco de dados de perdas está indicado no bloco da regra de negócio (`prob_violado > 0.70`).
+
+---
+
+## Treino de Modelo
+
+Modelo pré-treinado MobilenetV2
+
+Sintético para teste de pipeline - gera imagens com e sem ruido para teste de classes apenas.
+Real - treina com imagens fornecidas para duas classes normal e violado com as caracteristicas ambientais.
+
+
