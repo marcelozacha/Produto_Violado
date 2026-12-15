@@ -95,7 +95,7 @@ uv init
 uv add opencv-python numpy tensorflow ultralytics
 
 # Executa o monitor de auditoria
-uv run python main.py
+uv run python detectviolateproduct.py
 ```
 
 > **Dica:** Para encerrar a execução de forma limpa, pressione a tecla **`q`** com a janela do monitor em foco.
